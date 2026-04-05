@@ -1,0 +1,107 @@
+[
+  {
+    "id": "opp-nu-research",
+    "title": "Nazarbayev University Research Sprint",
+    "organizer": "Nazarbayev University",
+    "type": "research",
+    "deadline": "2026-04-28",
+    "country": "Kazakhstan",
+    "region_scope": "National",
+    "level": "Advanced",
+    "description": "Intensive research internship for students interested in AI, data analysis, and public impact projects.",
+    "requirements": [
+      "Strong motivation letter",
+      "Research or project experience",
+      "English reading proficiency"
+    ],
+    "skills": [
+      "python",
+      "research",
+      "data analysis",
+      "machine learning"
+    ],
+    "tags": [
+      "ai",
+      "research",
+      "university",
+      "kazakhstan"
+    ],
+    "verification_status": "verified",
+    "confidence": 0.96,
+    "source_label": "University verified call",
+    "source_url": null,
+    "screenshot_name": "nu-research-board.png",
+    "created_at": "2026-04-01T09:00:00",
+    "ai_summary": "Strong fit for students targeting research paths in Kazakhstan."
+  },
+  {
+    "id": "opp-astana-hack",
+    "title": "Astana Civic Tech Hackathon",
+    "organizer": "Astana Hub",
+    "type": "hackathon",
+    "deadline": "2026-04-18",
+    "country": "Kazakhstan",
+    "region_scope": "Central Asia",
+    "level": "Intermediate",
+    "description": "48-hour hackathon focused on civic data products, student startups, and smart city prototypes.",
+    "requirements": [
+      "Team of 2-5",
+      "Prototype idea",
+      "Interest in product building"
+    ],
+    "skills": [
+      "typescript",
+      "product design",
+      "pitching",
+      "frontend"
+    ],
+    "tags": [
+      "hackathon",
+      "startup",
+      "smart city",
+      "community"
+    ],
+    "verification_status": "community_verified",
+    "confidence": 0.89,
+    "source_label": "Community confirmed",
+    "source_url": null,
+    "screenshot_name": "astana-hackathon-story.png",
+    "created_at": "2026-04-03T13:40:00",
+    "ai_summary": "High-energy product sprint with good visibility for student founders."
+  },
+  {
+    "id": "opp-global-fellowship",
+    "title": "Global Emerging Leaders Fellowship",
+    "organizer": "Future Leaders Foundation",
+    "type": "grant",
+    "deadline": "2026-05-12",
+    "country": "United Kingdom",
+    "region_scope": "International",
+    "level": "Advanced",
+    "description": "Funding and mentorship program for students building social impact, climate, or education initiatives.",
+    "requirements": [
+      "Demonstrated leadership",
+      "Project portfolio",
+      "Interview round"
+    ],
+    "skills": [
+      "leadership",
+      "research",
+      "public speaking",
+      "project management"
+    ],
+    "tags": [
+      "grant",
+      "leadership",
+      "international",
+      "impact"
+    ],
+    "verification_status": "ai_extracted",
+    "confidence": 0.78,
+    "source_label": "AI extracted",
+    "source_url": null,
+    "screenshot_name": "global-fellowship-card.png",
+    "created_at": "2026-04-04T10:15:00",
+    "ai_summary": "Stretch opportunity with high upside for globally minded student leaders."
+  }
+]
